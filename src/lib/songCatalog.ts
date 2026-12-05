@@ -7,9 +7,11 @@
 // porque necesita la clave de Claude, que vive en Supabase y nunca en la web.
 import { Platform } from 'react-native';
 import type { SectionType, SourceLink } from '../data/types';
+import { functionUrl } from './supabaseConfig';
 
-/** Dirección de la función song-analysis. Se puede cambiar al compilar con EXPO_PUBLIC_SONG_ANALYSIS_URL. */
-export const SONG_ANALYSIS_URL: string = process.env.EXPO_PUBLIC_SONG_ANALYSIS_URL ?? '';
+/** Dirección de la función song-analysis: sale de supabaseConfig.ts (o de EXPO_PUBLIC_SONG_ANALYSIS_URL). */
+export const SONG_ANALYSIS_URL: string =
+  process.env.EXPO_PUBLIC_SONG_ANALYSIS_URL || functionUrl('song-analysis');
 export const analysisOnline = () => SONG_ANALYSIS_URL.length > 0;
 
 export interface CatalogTrack {

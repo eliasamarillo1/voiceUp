@@ -1,0 +1,7 @@
+# Configuración mínima de Supabase para VoiceUp.
+# Las funciones abi-chat y song-analysis son públicas (la web no inicia sesión), así que no exige token de usuario.
+[functions.abi-chat]
+verify_jwt = false
+
+[functions.song-analysis]
+verify_jwt = false
