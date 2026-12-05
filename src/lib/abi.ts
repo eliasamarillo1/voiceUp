@@ -4,12 +4,13 @@
 import { songById } from '../data/songs';
 import { techniqueById, techniques } from '../data/techniques';
 import { warmupRoutines, warmupSteps } from '../data/warmups';
+import { functionUrl } from './supabaseConfig';
 
 /**
- * Dirección de la función abi-chat. Se puede cambiar al compilar con EXPO_PUBLIC_ABI_URL.
+ * Dirección de la función abi-chat: sale de supabaseConfig.ts (o de EXPO_PUBLIC_ABI_URL).
  * Mientras esté vacía, Abi solo da sus consejos de siempre y explica que aún no puede charlar.
  */
-export const ABI_URL: string = process.env.EXPO_PUBLIC_ABI_URL ?? '';
+export const ABI_URL: string = process.env.EXPO_PUBLIC_ABI_URL || functionUrl('abi-chat');
 
 export const abiOnline = () => ABI_URL.length > 0;
 

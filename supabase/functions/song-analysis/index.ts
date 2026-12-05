@@ -246,7 +246,7 @@ async function analyze(track: CatalogTrack, ip: string) {
     betas: ['server-side-fallback-2026-07-01'],
     fallbacks: 'default',
     output_config: { effort: 'low', format: { type: 'json_schema', schema: SCHEMA } },
-    tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: 3 }],
+    tools: [{ type: 'web_search_20260318', name: 'web_search', max_uses: 3 }],
     system: SYSTEM,
     messages: [{ role: 'user', content: prompt }],
   });

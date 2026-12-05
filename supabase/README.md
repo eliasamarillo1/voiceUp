@@ -8,6 +8,9 @@ secreto con el nombre `ANTHROPIC_API_KEY`.
 
 ## Puesta en marcha (una sola vez)
 
+> Guía completa y en orden, para las fichas y Abi a la vez: [PUESTA-EN-MARCHA.md](PUESTA-EN-MARCHA.md).
+> Si la sigues, la web solo necesita la dirección del proyecto en `src/lib/supabaseConfig.ts`.
+
 1. **Clave de Claude.** En https://platform.claude.com: añade saldo en *Billing*, pon un límite
    de gasto mensual en *Limits* y crea una clave en *API keys*. Cópiala; no la pegues en ningún chat.
 2. **Proyecto de Supabase.** En https://supabase.com crea una cuenta y un proyecto (plan gratuito).

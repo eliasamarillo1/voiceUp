@@ -12,6 +12,9 @@ La clave de Claude **nunca** va en la web ni en este repositorio: vive en Supaba
 
 ## Puesta en marcha (una sola vez)
 
+> Guía completa y en orden, para las fichas y Abi a la vez: [PUESTA-EN-MARCHA.md](PUESTA-EN-MARCHA.md).
+> Si la sigues, la web solo necesita la dirección del proyecto en `src/lib/supabaseConfig.ts`.
+
 1. **Tabla para guardar las fichas.** En Supabase: *SQL Editor → New query*. Pega el contenido de
    `sql/song_analyses.sql` y pulsa *Run*. Así cada canción se analiza una sola vez.
 2. **Función.** *Edge Functions → Deploy a new function → Via editor*. Nombre: `song-analysis`.
